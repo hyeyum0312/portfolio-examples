@@ -1,2 +1,22 @@
-# portfolio-examples
-Frontend code examples extracted from real-world projects and portfolio case studies.
+# 포트폴리오 예제 코드
+
+포트폴리오에 작성한 주요 문제 해결 사례를
+간략화된 예제 코드로 정리한 저장소입니다.
+
+실제 서비스 코드는 포함되어 있지 않으며,
+실무에서 사용한 핵심 아이디어와 구조를 재구성했습니다.
+
+## 예제 목록
+
+### 1. 뒤로가기 우선순위 처리
+Dialog, BottomSheet, Overlay가 중첩된 환경에서
+우선순위 기반으로 뒤로가기 이벤트를 처리하는 구조
+
+### 2. AI 작업 상태 관리
+장시간 작업 환경에서 polling 기반 상태 관리 구조
+
+### 3. 앱 복구 구조
+앱 재실행 및 WebView 재마운트 이후 상태 복구 흐름
+
+### 4. 녹음 상태 유지
+앱 생명주기 변화에 대응하는 상태 동기화 구조
